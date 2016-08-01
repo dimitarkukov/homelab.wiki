@@ -30,4 +30,4 @@ In order for this to work properly you have to add a NAT rule in pfSense, otherw
 pfSense is also running a DHCP server on the LAN interface. The range is 192.168.2.25-245. A thing to point out is the "network boot" section. The homelab has a FOG server(discussed further down). The "default bios file name" is "undionly.kpxe". This is the one used for UEFI capable pcs. The IP of the "next server" is the ip of the FOG server which is "192.168.2.13" in this setup.
 
 ### OpenVPN setup
-pfSense is also running an OpenVPN server. 
+pfSense is also running an OpenVPN server. It listens on the WAN interface IP, the protocol is UDP and the port is the default OpenVPN one - 1194. The tunnel network 192.168.3.0/24 and the allowed subnet is the LAN network, which is 192.168.2.0/24
