@@ -2,12 +2,24 @@
 
 This is going to be an attempt to document my homalab, which is used for educational and testing purposes.
 
-
 ## Diagram of the homelab
 ![Imgur](http://i.imgur.com/QyHirpy.png)
-# Components of the homelab
 
+# Components of the homelab
 ## pfSense
 The main component of this homelab is the pfSense box. It is designed to be an enterprise ready firewall, but also has other functionality. In this homelab setup it also is a DHCP server for the LAN segment and A VPN server. 
 
-### basic setup
+### pfSense basic setup
+[config file for pfSense](https://www.dropbox.com/s/9nf1vjmujf9hsw3/config-pfSense.localdomain-20160801150438.xml?dl=0)
+
+WAN IP - 192.168.1.53
+LAN IP - 192.168.2.1
+LAN DHCP range - 192.168.2.11 - 192.168.2.245
+
+The pfSense box is a pseudo router/firewall in this setup. It serves DHCP to the lan segment under it. 
+
+**Important**
+In order for this to work properly you have to add a NAT rule in pfSense, otherwise the lan segment won't have access to the outside world.
+
+![Imgur](https://i.imgur.com/89CqLvb.png)
+
