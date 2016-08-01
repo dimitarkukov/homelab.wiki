@@ -4,5 +4,5 @@ This is going to be an attempt to document my homalab, which is used for educati
 
 
 ## Diagram of the homelab
-[[https://imgur.com/a/kNI6H]]
+![Image](https://imgur.com/a/kNI6H)
 The main component of this homelab is the pfSense box. It is designed to be an enterprise ready firewall, but also has other functionality. 
