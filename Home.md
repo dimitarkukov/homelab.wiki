@@ -2,6 +2,13 @@
 
 This is going to be an attempt to document my homalab, which is used for educational and testing purposes.
 
+##Credentials for the virtual machines
+These are just for a reminder and not represend real username/password usage.
+pfsense VM:
+WebGUI: admin/admin
+        vpnuser/vpnuser123 (not sure about this one, will edit later)
+
+FOG: root/123456
 
 
 ## Diagram of the homelab
