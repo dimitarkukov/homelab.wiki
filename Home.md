@@ -9,9 +9,15 @@ pfsense VM:
 
 WebGUI: admin/admin
 
-        vpnuser/vpnuser123 (not sure about this one, will edit later)
+vpnuser/vpnuser123 (not sure about this one, will edit later)
 
-FOG: root/123456
+FOG: 
+
+root/123456
+
+WebGUI:
+
+fog/password
 
 
 ## Diagram of the homelab
