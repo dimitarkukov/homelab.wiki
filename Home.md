@@ -5,7 +5,7 @@ This is going to be an attempt to document my homalab, which is used for educati
 ##Credentials for the virtual machines
 These are just for a reminder and not represend real username/password usage.
 
-###pfsense VM:
+**pfsense VM:**
 
 WebGUI: admin/admin
 
