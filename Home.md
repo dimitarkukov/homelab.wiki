@@ -58,3 +58,9 @@ pfSense is also running a DHCP server on the LAN interface. The range is 192.168
 
 ### OpenVPN setup
 pfSense is also running an OpenVPN server. It listens on the WAN interface IP, the protocol is UDP and the port is the default OpenVPN one - 1194. The tunnel network 192.168.3.0/24 and the allowed subnet is the LAN network, which is 192.168.2.0/24
+
+A nice explanation of the setup process can be found here :
+
+https://www.derman.com/blogs/OpenVPN-Firewall-Setup
+
+Some notes on the setup. You have to have a NAT rule and a Firewall rule in order for the VPN network to have access to the outside.
