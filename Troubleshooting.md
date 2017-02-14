@@ -1,6 +1,6 @@
 fog server doesnt want to update database schema:
 
-`Here is the post with the answer (I prefer vi to nano but I just copied the post as it was from the FOG forums) I will do this and let everyone know:
+> Here is the post with the answer (I prefer vi to nano but I just copied the post as it was from the FOG forums) I will do this and let everyone know:
 
 Open up﻿
 BASH
@@ -26,5 +26,4 @@ BASH
 sudo dpkg-reconfigure mysql-server-5.5
 replace the last two numbers if using a different version of mySQL
 
-﻿enter in the new password`
-
+﻿enter in the new password
