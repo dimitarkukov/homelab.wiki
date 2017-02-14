@@ -1,4 +1,4 @@
-fog server doesnt want to update database schema:
+# fog server doesnt want to update database schema:
 
 > Here is the post with the answer (I prefer vi to nano but I just copied the post as it was from the FOG forums) I will do this and let everyone know:
 
