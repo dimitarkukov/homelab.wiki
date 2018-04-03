@@ -1,4 +1,4 @@
-# Homelab documentation as of mid 2016
+# Homelab documentation
 
 This is going to be an attempt to document my homalab, which is used for educational and testing purposes.
 
