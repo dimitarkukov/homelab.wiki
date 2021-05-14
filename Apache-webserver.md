@@ -1,6 +1,7 @@
 Example of virtual host file /etc/apache2/sites-available/testing.conf
-<pre>
-<VirtualHost *:8082>
+
+    <VirtualHost *:8082>
+
     ServerAdmin webmaster@localhost
     DocumentRoot /var/www/html/testing
     ErrorLog ${APACHE_LOG_DIR}/error.log
@@ -9,24 +10,22 @@ Example of virtual host file /etc/apache2/sites-available/testing.conf
     SSLCertificateFile /root/mycertificate.crt
     SSLCertificateKeyFile /root/myprivatekey.key
 
-</VirtualHost>
-</pre>
+    <VirtualHost>
+
 
 enable site by typing
-<pre>
-a2ensite testing.conf
-</pre>
+
+    a2ensite testing.conf
+
 
 enable ssl by typing
-<pre>
-a2enmod ssl
-</pre>
+
+    a2enmod ssl
+
 
 edit file /etc/apache2/ports.conf
-<pre>
 
-Listen 80
-Listen *:8080 
-Listen *:8082 #this line must match virtualhost file definition
+    Listen 80
+    Listen *:8080 
+    Listen *:8082 #this line must match virtualhost file definition
 
-</pre>
