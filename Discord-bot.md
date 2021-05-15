@@ -8,6 +8,6 @@ bot -> add bot
 
 OAuth2 -> select bot -> give permissions -> copy link -> add bot to server
 
-**install discord dependencies **
+**install discord dependencies**
 
     pip install -U discord.py
