@@ -1,7 +1,10 @@
 **on the server**
 
-    apt install slapd ldap-utils
+    apt install slapd ldap-utils nscd
     
+**on client**
+
+    install libnss-ldap libpam-ldap ldap-utils nscd
 
 _/etc/hosts_
 
@@ -58,3 +61,7 @@ _/etc/pam.d/common-session_
 _/etc/pam.d/common-password_
 
     password        [success=1 user_unknown=ignore default=die]     pam_ldap.so try_first_pass
+
+
+**reconfigure**
+   pam-auth-update
