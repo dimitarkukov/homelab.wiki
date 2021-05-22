@@ -50,3 +50,11 @@ group:          compat systemd ldap
 shadow:         compat
 gshadow:        files
 </pre>
+
+_/etc/pam.d/common-session_
+
+    session optional pam_mkhomedir.so skel=/etc/skel umask=077
+
+_/etc/pam.d/common-password_
+
+    password        [success=1 user_unknown=ignore default=die]     pam_ldap.so try_first_pass
