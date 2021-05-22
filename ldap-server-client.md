@@ -37,3 +37,16 @@ userPassword: 123456
 loginShell: /bin/bash
 homeDirectory: /home/dkukov
 </pre>
+
+**adding a base dn with a file**
+    
+    ldapadd -x -D cn=admin,dc=ldap,dc=ubuntu18,dc=local -W -f basedn.ldif
+
+
+_/etc/nsswitch.conf_
+<pre>
+passwd:         compat systemd ldap
+group:          compat systemd ldap
+shadow:         compat
+gshadow:        files
+</pre>
