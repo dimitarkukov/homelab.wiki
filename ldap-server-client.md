@@ -64,4 +64,5 @@ _/etc/pam.d/common-password_
 
 
 **reconfigure**
+
    pam-auth-update
